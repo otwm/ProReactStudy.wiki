@@ -127,7 +127,7 @@ all()는 주어진 프라미스가 모두 이루어질때 새로운 프라미스
 
 
 
-### 참고
+## 참고
 [ECMAScript 6 길들이기](http://www.yes24.com/24/goods/23904865)
 
 [nhnent github / fe.javascript / promise](https://github.com/nhnent/fe.javascript/wiki/August-31-%E2%80%94-September-4,-2015)
