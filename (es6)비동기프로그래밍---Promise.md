@@ -79,3 +79,65 @@ then()에 전한 콜백은 비동기 실행된다.
 [예제](https://jsfiddle.net/majestin/kw7z32xk/6/)
 
 ![Promise 패턴](https://mdn.mozillademos.org/files/8633/promises.png)
+
+
+
+## 프라미스 관련 메서드 
+####catch(onRejected) 메서드
+
+then() 메소드로 다른 기능 없이 에러/예외만 처리하고자 할 때는 catch() 메서드를 쓴다.
+
+```
+promise.then(unll, function(reason) {
+
+});
+
+promise.catch(function(reason){
+
+});
+
+![catch 메서드](http://cfile23.uf.tistory.com/image/257CF64C5444D93006ED4D)
+
+asyncThing1()
+	.then(function() { return asyncThing2();})
+	.then(function() { return asyncThing3();})
+	.catch(function(err) { return asyncRecovery1();})
+
+	.then(function() { return asyncThing4();}, function(err) { return asyncRecovery2(); })
+	.catch(function(err) { console.log("Don't worry about it");})
+
+	.then(function() { console.log("All done!");});
+	
+```
+
+
+
+####Promise.all(value) 메서드
+all()는 주어진 프라미스가 모두 이루어질때 새로운 프라미스를 반환하는 메서드다.
+
+[예제](https://jsfiddle.net/majestin/sf9go2n3/)
+
+
+
+
+##QUIZ
+
+[예제](https://jsfiddle.net/majestin/anoL1gnw/)
+
+
+
+
+### 참고
+[ECMAScript 6 길들이기](http://www.yes24.com/24/goods/23904865)
+
+[nhnent github / fe.javascript / promise](https://github.com/nhnent/fe.javascript/wiki/August-31-%E2%80%94-September-4,-2015)
+
+[marocchino github](https://gist.github.com/marocchino/841e2ff62f59f420f9d9)
+
+[toast meetup! - ES6의 제너레이터를 사용한 비동기 프로그래밍](http://meetup.toast.com/posts/73)
+
+[MDN](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+
+
+
+
