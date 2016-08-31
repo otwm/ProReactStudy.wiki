@@ -96,7 +96,6 @@ promise.catch(function(reason){
 
 });
 
-![catch 메서드](http://cfile23.uf.tistory.com/image/257CF64C5444D93006ED4D)
 
 asyncThing1()
 	.then(function() { return asyncThing2();})
@@ -110,6 +109,7 @@ asyncThing1()
 	
 ```
 
+![catch 메서드](http://cfile23.uf.tistory.com/image/257CF64C5444D93006ED4D)
 
 
 ####Promise.all(value) 메서드
