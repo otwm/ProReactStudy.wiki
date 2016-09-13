@@ -229,7 +229,7 @@ it('CheckboxWithLabel changes the text after click', () => {
 });
 ```
 
-
+[리엑트 테스트 유틸](https://facebook.github.io/react/docs/test-utils-ko-KR.html)  
 [basic test](https://facebook.github.io/jest/docs/api.html#basic-testing)  
 [expect](https://facebook.github.io/jest/docs/api.html#expect-value)  
 [finddomnode](https://facebook.github.io/react/docs/top-level-api-ko-KR.html#reactdom.finddomnode)  
