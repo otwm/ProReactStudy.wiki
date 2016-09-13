@@ -22,7 +22,7 @@
 npm install --save-dev jest-cli babel-jest
 ```
   
-
+[finddomnode](https://facebook.github.io/react/docs/top-level-api-ko-KR.html#reactdom.finddomnode)
 
 
 
